@@ -1,0 +1,9 @@
+hc18/
+data/
+*.zip
+*.h5
+*.pt
+*.pth
+*.onnx
+.ipynb_checkpoints/
+__pycache__/
